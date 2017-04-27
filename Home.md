@@ -7,7 +7,7 @@ This library doesn't have any dependency.
 
 Welcome to the LuaMidi wiki. Here we aim to explain every aspect of LuaMidi, from installation to writing any data a MIDI file can hold. If there's something you didn't find here, please, post an [issue](https://github.com/PedroAlvesV/LuaMidi/issues) and it'll be answered as quickly as possible.
 
-**Warning:** This wiki is still under construction. Many pages must be missing.
+**Warning:** This wiki is still under construction. Many pages may be missing.
 
 ## Pages
 
