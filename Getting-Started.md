@@ -2,7 +2,7 @@
 
 ## Installation
 
-To install LuaMidi, use [LuaRocks](https://github.com/luarocks/luarocks):
+To install **LuaMidi ♫**, use [LuaRocks](https://github.com/luarocks/luarocks):
 
 ```
 $ luarocks install luamidi
@@ -41,8 +41,5 @@ local writer = Writer.new(track)
 writer:save_MIDI('C Major Scale')
 ```
 
-Even though the above example creates a working MIDI file, it's encouragable to add some metadata to MIDI files. A more complete version of this code can be found here: [src/c_major_scale.lua](https://github.com/PedroAlvesV/LuaMidi/tree/master/src/c_major_scale.lua)
-
-This short script works over the basics of LuaMidi. Initially, it creates a `Track` object. Then, it creates an array(`notes`) with the notes as strings. After that, it adds this array to a new `NoteEvent`, also passing `true` as `sequential` field to indicate the notes won't be played at the same time. Once the track is ready, it creates a `Writer` object passing the track as parameter. With all tracks' data, the `Writer` can produce a working MIDI file.
-
-You can check the complete documentation at [the wiki](https://github.com/PedroAlvesV/LuaMidi/wiki).
+As there's already an inline explanation in the code, it's not needed to make a narrative out of it.  
+For further explanation, check the [[Classes]] page.
