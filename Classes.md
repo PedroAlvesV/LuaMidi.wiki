@@ -173,20 +173,20 @@ A ProgramChangeEvent makes it possible to change the "program" of a channel, whi
 ### Methods
 <table>
 	<tr>
-	<td class="name" nowrap><a href="#ProgramChangeEvent:new">ProgramChangeEvent:new (pcnumber)</a></td>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/ProgramChangeEvent.html#ProgramChangeEvent:new">ProgramChangeEvent:new (pcnumber)</a></td>
 	<td class="summary">Creates a new ProgramChangeEvent to change the
  track's instrument</td>
 	</tr>
 	<tr>
-	<td class="name" nowrap><a href="#ProgramChangeEvent:print">ProgramChangeEvent:print ()</a></td>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/ProgramChangeEvent.html#ProgramChangeEvent:print">ProgramChangeEvent:print ()</a></td>
 	<td class="summary">Prints event's data in a human-friendly style</td>
 	</tr>
 	<tr>
-	<td class="name" nowrap><a href="#ProgramChangeEvent:set_value">ProgramChangeEvent:set_value (value)</a></td>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/ProgramChangeEvent.html#ProgramChangeEvent:set_value">ProgramChangeEvent:set_value (value)</a></td>
 	<td class="summary">Sets ProgramChangeEvent's value</td>
 	</tr>
 	<tr>
-	<td class="name" nowrap><a href="#ProgramChangeEvent:get_value">ProgramChangeEvent:get_value ()</a></td>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/ProgramChangeEvent.html#ProgramChangeEvent:get_value">ProgramChangeEvent:get_value ()</a></td>
 	<td class="summary">Gets ProgramChangeEvent's value</td>
 	</tr>
 </table>
