@@ -5,7 +5,7 @@ This library doesn't have <strong>any</strong> dependencies.
 
 ## Welcome
 
-Welcome to the wiki. It aims to explain every aspect of **LuaMidi ♫**, from installation to writing a MIDI file with everything it offers. If there's something you didn't find here, please, post an [issue](https://github.com/PedroAlvesV/LuaMidi/issues) and it'll be answered as quickly as possible.
+Welcome to the wiki. It aims to explain every aspect of **LuaMidi ♫**, from [installation](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#installation) to [writing a MIDI file](https://github.com/PedroAlvesV/LuaMidi/wiki/Writing-Stairway-to-Heaven) with everything it offers. If there's something you didn't find here, please, post an [issue](https://github.com/PedroAlvesV/LuaMidi/issues) and it'll be answered as quickly as possible.
 
 **Warning:** This wiki is still under construction. Many pages may be missing.
 
@@ -20,6 +20,5 @@ Welcome to the wiki. It aims to explain every aspect of **LuaMidi ♫**, from in
 * [[Writing Stairway to Heaven]]
 * [API Reference](https://pedroalvesv.github.io/LuaMidi/)
 * [[Examples]]
-* [[Multi-track]]
 <!-- * [[F.A.Q.]] -->
  
