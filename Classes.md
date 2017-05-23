@@ -156,6 +156,19 @@ NoteEvent.new({pitch = {'A3', 'C4', 'E4', 'C5', 'E5'}, duration = '8', sequentia
 	</tr>
 </table>
 
+# ProgramChangeEvent
+
+### Description
+A ProgramChangeEvent make it possible to change the "program" of a channel, which is, for the first 15 channels and most of MIDI devices, changing the *instrument sound*. This event is mostly the same as the raw MIDI data. That's due the fact that this is one of the shortest events, being just 2 bytes long.
+
+### Properties
+
+### Methods
+
+### External links
+- https://en.wikipedia.org/wiki/General_MIDI#Program_change_events
+- http://midi.teragonaudio.com/tech/midispec/pgm.htm
+
 # Track
 
 ### Description
@@ -165,14 +178,6 @@ NoteEvent.new({pitch = {'A3', 'C4', 'E4', 'C5', 'E5'}, duration = '8', sequentia
 ### Methods
 
 # Writer
-
-### Description
-
-### Properties
-
-### Methods
-
-# ProgramChangeEvent
 
 ### Description
 
