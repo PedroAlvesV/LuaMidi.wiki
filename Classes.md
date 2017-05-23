@@ -166,8 +166,30 @@ https://www.cs.cmu.edu/~music/cmsip/readings/MIDI%20tutorial%20for%20programmers
 A ProgramChangeEvent makes it possible to change the "program" of a channel, which is, for the first 15 channels and most of MIDI devices, changing the *instrument sound*. This event is mostly the same as the raw MIDI data. That's due to the fact that this is one of the shortest events, being just 2 bytes long.
 
 ### Properties
+| Name     | Type   | Description                      |
+|----------|--------|----------------------------------|
+| pcnumber | number | a valid MIDI patch change number |
 
 ### Methods
+<table>
+	<tr>
+	<td class="name" nowrap><a href="#ProgramChangeEvent:new">ProgramChangeEvent:new (pcnumber)</a></td>
+	<td class="summary">Creates a new ProgramChangeEvent to change the
+ track's instrument</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#ProgramChangeEvent:print">ProgramChangeEvent:print ()</a></td>
+	<td class="summary">Prints event's data in a human-friendly style</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#ProgramChangeEvent:set_value">ProgramChangeEvent:set_value (value)</a></td>
+	<td class="summary">Sets ProgramChangeEvent's value</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#ProgramChangeEvent:get_value">ProgramChangeEvent:get_value ()</a></td>
+	<td class="summary">Gets ProgramChangeEvent's value</td>
+	</tr>
+</table>
 
 ### External links
 - https://en.wikipedia.org/wiki/General_MIDI#Program_change_events
