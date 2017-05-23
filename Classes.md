@@ -1,7 +1,7 @@
 - [NoteEvent](#noteevent)
+- [ProgramChangeEvent](#programchangeevent)
 - [Track](#track)
 - [Writer](#writer)
-- [ProgramChangeEvent](#programchangeevent)
 - [LuaMidi](#luamidi)
 
 # NoteEvent
@@ -163,7 +163,7 @@ https://www.cs.cmu.edu/~music/cmsip/readings/MIDI%20tutorial%20for%20programmers
 # ProgramChangeEvent
 
 ### Description
-A ProgramChangeEvent make it possible to change the "program" of a channel, which is, for the first 15 channels and most of MIDI devices, changing the *instrument sound*. This event is mostly the same as the raw MIDI data. That's due the fact that this is one of the shortest events, being just 2 bytes long.
+A ProgramChangeEvent makes it possible to change the "program" of a channel, which is, for the first 15 channels and most of MIDI devices, changing the *instrument sound*. This event is mostly the same as the raw MIDI data. That's due to the fact that this is one of the shortest events, being just 2 bytes long.
 
 ### Properties
 
