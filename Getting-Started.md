@@ -41,5 +41,5 @@ local writer = Writer.new(track)
 writer:save_MIDI('C Major Scale')
 ```
 
-As there's already an inline explanation in the code, it's not needed to make a narrative out of it.  
-For further explanation, check the [[Classes]] page.
+As there's already an inline explanation in the code, it's not needed to make a narrative out of it. That's the basic routine of a MIDI file construction. A more complex example can be seen at [[Writing Stairway to Heaven]].  
+For further explanation about it, check the [[Classes]] page.
