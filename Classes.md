@@ -1,8 +1,8 @@
-- [NoteEvent](#NoteEvent)
-- [Track](#Track)
-- [Writer](#Writer)
-- [ProgramChangeEvent](#ProgramChangeEvent)
-- [LuaMidi](#LuaMidi)
+- [NoteEvent](#noteevent)
+- [Track](#track)
+- [Writer](#writer)
+- [ProgramChangeEvent](#programchangeevent)
+- [LuaMidi](#luamidi)
 
 # NoteEvent
 
