@@ -1,11 +1,11 @@
-# LuaMidi ♫
+# LuaMidi ♫ – The Lua library to read and write MIDI files
 
-LuaMidi is a library to write MIDI programmatically in Lua. It is designed to produce from simple single-track note-only MIDI, to complete multi-track, featuring arpeggios and chords, with any metadata embedded MIDI files.  
-This library doesn't have any dependency.
+<p align="justify"><strong>LuaMidi ♫</strong> is the pure Lua library to reading and writing MIDI files, with friendly API. As it provides MIDI data's total abstraction, it doesn't require the user to concern about technical stuff, such as delta time and NoteOn/NoteOff signals. Its methods are intuitive and its objects' data are completely human-readable.</p>  
+This library doesn't have **any** dependencies.  
 
 ## Welcome
 
-Welcome to the LuaMidi wiki. Here we aim to explain every aspect of LuaMidi, from installation to writing any data a MIDI file can hold. If there's something you didn't find here, please, post an [issue](https://github.com/PedroAlvesV/LuaMidi/issues) and it'll be answered as quickly as possible.
+Welcome to the wiki. It aims to explain every aspect of **LuaMidi ♫**, from installation to writing a MIDI file with everything it offers. If there's something you didn't find here, please, post an [issue](https://github.com/PedroAlvesV/LuaMidi/issues) and it'll be answered as quickly as possible.
 
 **Warning:** This wiki is still under construction. Many pages may be missing.
 
@@ -16,8 +16,8 @@ Welcome to the LuaMidi wiki. Here we aim to explain every aspect of LuaMidi, fro
   * [Usage](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#usage)
   * [Classes](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#classes)
   * [Routines](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#routines)
-* [[Writting the C Major Scale]]
-* [[Writting Stairway to Heaven]]
+* [[Writing the C Major Scale]]
+* [[Writing Stairway to Heaven]]
 * [API Reference](https://pedroalvesv.github.io/LuaMidi/)
 * [[Examples]]
 * [[Multi-track]]
