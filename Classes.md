@@ -1,3 +1,4 @@
+# Summary
 - [NoteEvent](#noteevent)
 - [ProgramChangeEvent](#programchangeevent)
 - [Track](#track)
@@ -157,13 +158,24 @@ NoteEvent.new({pitch = {'A3', 'C4', 'E4', 'C5', 'E5'}, duration = '8', sequentia
 </table>
 
 ### External links
-https://www.noterepeat.com/articles/how-to/213-midi-basics-common-terms-explained#F
-https://www.cs.cmu.edu/~music/cmsip/readings/MIDI%20tutorial%20for%20programmers.html
+- https://www.noterepeat.com/articles/how-to/213-midi-basics-common-terms-explained#F
+- https://www.cs.cmu.edu/~music/cmsip/readings/MIDI%20tutorial%20for%20programmers.html
+- http://entertainment.howstuffworks.com/midi1.htm
+- http://www.homerecordinghub.com/midi.html
+- http://midi.teragonaudio.com/tutr/notenum.htm
+- http://midi.teragonaudio.com/tech/midispec/noteon.htm
+- http://midi.teragonaudio.com/tech/midispec/noteoff.htm
 
 # ProgramChangeEvent
 
 ### Description
 A ProgramChangeEvent makes it possible to change the "program" of a channel, which is, for the first 15 channels and most of MIDI devices, changing the *instrument sound*. This event is mostly the same as the raw MIDI data. That's due to the fact that this is one of the shortest events, being just 2 bytes long.
+
+### Usage
+```lua
+-- Sets the instrument sound or "program" to #25, which is usually the Nylon Guitar
+ProgramChangeEvent.new(25)
+```
 
 ### Properties
 | Name     | Type   | Description                      |
@@ -194,14 +206,129 @@ A ProgramChangeEvent makes it possible to change the "program" of a channel, whi
 ### External links
 - https://en.wikipedia.org/wiki/General_MIDI#Program_change_events
 - http://midi.teragonaudio.com/tech/midispec/pgm.htm
+- http://midi.teragonaudio.com/tech/midispec.htm
+- https://www.noterepeat.com/articles/how-to/213-midi-basics-common-terms-explained#H
 
 # Track
 
 ### Description
+An abstraction to represent a MIDI track. It comprises the events (Note, Meta and ProgramChange) and handles it's own setup data, as its header (MTrk) and its [meta-event ending](http://www.recordingblogs.com/sa/Wiki/topic/MIDI-End-of-Track-meta-message). Because MIDI meta events are always tied to tracks, **LuaMidi ♫** doesn't expect the user to directly create MetaEvents (which *is* an API class) objects, but to use Track's methods instead. These methods manage to create these objects and configure them.
+
+### Usage
+```lua
+-- Creates a new Track
+Track.new()
+
+-- Creates a new Track with a "name" meta event (set as "Track1")
+local trk = Track.new("Track1")
+
+-- Adds a NoteEvent to the Track
+trk:add_events(NoteEvent.new({pitch='C4'}))
+
+-- Adds a ProgramChangeEvent and adds a MetaEvent to describe which instrument it is supposed to be
+trk:add_events(ProgramChangeEvent.new(25)):set_instrument_name("Nylon Guitar")
+```
 
 ### Properties
+|   Name   |  Type |                  Description                  |
+|:--------:|:-----:|:---------------------------------------------:|
+| data     | array | events' binary data to be built by the Writer |
+| size     | array | binary data size to be built by the Writer    |
+| events   | array | events' objects                               |
+| metadata | array | readable metadata                             |
 
 ### Methods
+<table>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:new">Track:new ([name])</a></td>
+	<td class="summary">Creates a new Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:add_events">Track:add_events (events, map_function)</a></td>
+	<td class="summary">Adds an event-list (or single event) to the track.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_events">Track:get_events (filter)</a></td>
+	<td class="summary">Gets events from Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_tempo">Track:set_tempo (bpm)</a></td>
+	<td class="summary">Sets Track's tempo</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_time_signature">Track:set_time_signature (num, den[, midi_clocks_tick=<code>24</code>[, notes_midi_clock=<code>8</code>]])</a></td>
+	<td class="summary">Sets Track's time signature</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_key_signature">Track:set_key_signature (sf, mi)</a></td>
+	<td class="summary">Sets Track's key signature</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_text">Track:set_text (text)</a></td>
+	<td class="summary">Sets text to Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_copyright">Track:set_copyright (copyright)</a></td>
+	<td class="summary">Sets copyright to Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_name">Track:set_name (name)</a></td>
+	<td class="summary">Sets a name to Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_instrument_name">Track:set_instrument_name (instrument_name)</a></td>
+	<td class="summary">Sets instrument name to Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_lyric">Track:set_lyric (lyric)</a></td>
+	<td class="summary">Sets lyric to Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_marker">Track:set_marker (marker)</a></td>
+	<td class="summary">Sets marker text to Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:set_cue_point">Track:set_cue_point (cue_point)</a></td>
+	<td class="summary">Sets cue point to Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:poly_mode_on">Track:poly_mode_on ()</a></td>
+	<td class="summary">Activates poly mode</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_text">Track:get_text ()</a></td>
+	<td class="summary">Gets text from Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_copyright">Track:get_copyright ()</a></td>
+	<td class="summary">Gets copyright from Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_name">Track:get_name ()</a></td>
+	<td class="summary">Gets name from Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_instrument_name">Track:get_instrument_name ()</a></td>
+	<td class="summary">Gets instrument name from Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_lyric">Track:get_lyric ()</a></td>
+	<td class="summary">Gets lyric from Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_marker">Track:get_marker ()</a></td>
+	<td class="summary">Gets marker from Track</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="https://pedroalvesv.github.io/LuaMidi/classes/Track.html#Track:get_cue_point">Track:get_cue_point ()</a></td>
+	<td class="summary">Gets cue point from Track</td>
+	</tr>
+</table>
+
+### External links
+- http://www.somascape.org/midi/tech/mfile.html#mtrk
+- http://www.homerecordinghub.com/midi-channels.html
+- http://www.somascape.org/midi/tech/mfile.html#meta
 
 # Writer
 
