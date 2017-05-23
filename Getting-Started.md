@@ -1,6 +1,4 @@
-## Concepts
-
-**LuaMidi ♫** is an attempt to abstract the MIDI format (more precisely, the Standard MIDI Format) and offer the user a object-oriented-like control of its events. The API is as clearer and complete as (I could make) possible.
+**LuaMidi ♫** is an attempt to abstract the MIDI format (more precisely, the Standard MIDI Format) and offer the user an object-oriented-like control of its events. The API is as clearer and complete as (I could make) possible.
 
 ## Installation
 
