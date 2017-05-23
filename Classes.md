@@ -230,8 +230,8 @@ trk:add_events(ProgramChangeEvent.new(25)):set_instrument_name("Nylon Guitar")
 ```
 
 ### Properties
-|   Name   |  Type |                  Description                  |
-|:--------:|:-----:|:---------------------------------------------:|
+| Name     | Type  | Description                                   |
+|----------|-------|-----------------------------------------------|
 | data     | array | events' binary data to be built by the Writer |
 | size     | array | binary data size to be built by the Writer    |
 | events   | array | events' objects                               |
