@@ -1,3 +1,4 @@
+[[Home]] |
 [[Getting Started]] | 
 [[Writing the C Major Scale]] | 
 [[Writing Stairway to Heaven]] | 
