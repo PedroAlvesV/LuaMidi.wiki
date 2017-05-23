@@ -9,6 +9,22 @@
 ### Description
 Arguably, the core of the API. It holds every aspect of a MIDI note "process". I call it *process* because it requires two signals: one to start and another to end the note. There's also the *delta-time*, which is [not an intuitive concept](http://sites.uci.edu/camp2014/2014/05/19/timing-in-midi-files/). So, the NoteEvent class wraps it all and is, therefore, a bridge between an easily readable *note* concept and the MIDI format NoteOn+NoteOff event(s).
 
+### Usage
+```lua
+-- Creates a simple C note
+NoteEvent.new({pitch = 'C4'})
+-- Alternatively
+NoteEvent.new('C4')
+-- And using directly the MIDI note number
+NoteEvent.new(60)
+
+-- Creates an E5 chord (with default length of a quarter note)
+NoteEvent.new({pitch = {'E3', 'B3'}})
+
+-- Creates an A minor chord arpeggio event(s sequence) (with every note lasting an eighth note)
+NoteEvent.new({pitch = {'A3', 'C4', 'E4', 'C5', 'E5'}, duration = '8', sequential = true})
+```
+
 ### Properties
 <table>
     <thead>
