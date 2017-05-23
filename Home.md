@@ -1,7 +1,7 @@
 # LuaMidi ♫ – The Lua library to read and write MIDI files
 
 <p align="justify"><strong>LuaMidi ♫</strong> is the pure Lua library to reading and writing MIDI files, with friendly API. As it provides MIDI data's total abstraction, it doesn't require the user to concern about technical stuff, such as delta time and NoteOn/NoteOff signals. Its methods are intuitive and its objects' data are completely human-readable.</p>  
-This library doesn't have **any** dependencies.  
+This library doesn't have <strong>any</strong> dependencies.  
 
 ## Welcome
 
