@@ -14,11 +14,9 @@ Welcome to the wiki. It aims to explain every aspect of **LuaMidi ♫**, from [i
 * [[Getting Started]]
   * [Installation](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#installation)
   * [Usage](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#usage)
-  * [Classes](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#classes)
-  * [Routines](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#routines)
-* [[Writing the C Major Scale]]
+  * [Routine](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#routine)
+* [[Classes]]
 * [[Writing Stairway to Heaven]]
 * [API Reference](https://pedroalvesv.github.io/LuaMidi/)
 * [[Examples]]
-<!-- * [[F.A.Q.]] -->
  
