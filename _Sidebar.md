@@ -1,4 +1,5 @@
 ### Pages
+* [[Home]]
 * [[Getting Started]]
   * [Installation](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#installation)
   * [Usage](https://github.com/PedroAlvesV/LuaMidi/wiki/Getting-Started#usage)
