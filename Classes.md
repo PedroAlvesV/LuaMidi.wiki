@@ -156,6 +156,10 @@ NoteEvent.new({pitch = {'A3', 'C4', 'E4', 'C5', 'E5'}, duration = '8', sequentia
 	</tr>
 </table>
 
+### External links
+https://www.noterepeat.com/articles/how-to/213-midi-basics-common-terms-explained#F
+https://www.cs.cmu.edu/~music/cmsip/readings/MIDI%20tutorial%20for%20programmers.html
+
 # ProgramChangeEvent
 
 ### Description
