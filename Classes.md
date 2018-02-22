@@ -15,14 +15,12 @@ Arguably, the core of the API. It holds every aspect of a MIDI note "process". I
 -- Creates a simple C note
 NoteEvent.new({pitch = 'C4'})
 -- Alternatively
-NoteEvent.new('C4')
--- And using directly the MIDI note number
-NoteEvent.new(60)
+NoteEvent.new({pitch = 60})
 
 -- Creates an E5 chord (with default length of a quarter note)
 NoteEvent.new({pitch = {'E3', 'B3'}})
 
--- Creates an A minor chord arpeggio event(s sequence) (with every note lasting an eighth note)
+-- Creates an A minor chord arpeggio event(s sequence) (with each note lasting an eighth note)
 NoteEvent.new({pitch = {'A3', 'C4', 'E4', 'C5', 'E5'}, duration = '8', sequential = true})
 ```
 
